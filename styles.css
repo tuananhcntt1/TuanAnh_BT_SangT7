@@ -1,0 +1,33 @@
+:root{
+  --accent:#0b5cff;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;margin:16px;background:#f6f7fb}
+.container{max-width:1100px;margin:0 auto;background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1{margin:0 0 12px}
+.controls{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.controls input{flex:1;padding:8px;border:1px solid #ccc;border-radius:4px}
+.controls select{margin-left:6px;padding:6px}
+.sorts button{padding:6px 10px;border-radius:4px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse}
+thead th{background:#eee;text-align:left;padding:10px;border-bottom:2px solid #ddd}
+tbody td{padding:10px;border-bottom:1px solid #eee;vertical-align:middle}
+
+/* Zebra: one dark, one light */
+tbody tr:nth-child(odd){background:#000;color:#fff}
+tbody tr:nth-child(even){background:#fff;color:#000}
+
+/* Images: show whole image, not cropped */
+.product-image{width:100px;height:80px;display:block;object-fit:contain}
+
+.pagination{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.page-btn{padding:6px 10px;border-radius:4px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.page-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+.meta{font-size:13px;color:#666}
+
+@media (max-width:600px){
+  .product-image{width:70px;height:60px}
+  .controls{flex-direction:column;align-items:stretch}
+}
